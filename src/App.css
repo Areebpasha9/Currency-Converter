@@ -1,0 +1,100 @@
+.app-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-image:  linear-gradient(rgba(0, 0, 0, 0.5)),
+  url("https://img.freepik.com/free-vector/digital-global-technology-background_1017-17455.jpg");
+}
+
+
+.app-content {
+  width: 100%;
+}
+
+.converter-card {
+  width: 100%;
+  max-width: 448px;
+  margin: 0 auto;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+  background-color: rgba(80, 87, 210, 0.3);
+}
+
+.input-section {  
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.bottom-input {
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+
+.swap-button-container {
+  position: relative;
+  width: 100%;
+  height: 2px;
+}
+
+.swap-button {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  border: 2px solid white;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  padding: 2px 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.swap-button:hover {
+  background-color: #1d4ed8;
+}
+
+.swap-button:active {
+  background-color: #1e40af;
+}
+
+.convert-button {
+  width: 100%;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.convert-button:hover {
+  background-color: #1d4ed8;
+}
+
+.convert-button:active {
+  background-color: #1e40af;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .converter-card {
+    margin: 0 16px;
+    padding: 16px;
+  }
+
+  .app-container {
+    padding: 16px;
+  }
+}
